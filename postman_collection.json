@@ -1,0 +1,59 @@
+{
+  "info": {
+    "name": "KPA-YourName",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Wheel Spec",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"formNumber\": \"WHEEL-2025-001\",\n  \"submittedBy\": \"user_id_123\",\n  \"submittedDate\": \"2025-07-03\",\n  \"fields\": {\n    \"treadDiameterNew\": \"915 (900-1000)\"\n  }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/forms/wheel-specifications",
+          "host": [
+            "http://localhost:8000"
+          ],
+          "path": [
+            "api",
+            "forms",
+            "wheel-specifications"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Search Wheel Spec",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/forms/search?formNumber=WHEEL-2025-001",
+          "host": [
+            "http://localhost:8000"
+          ],
+          "path": [
+            "api",
+            "forms",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "formNumber",
+              "value": "WHEEL-2025-001"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
